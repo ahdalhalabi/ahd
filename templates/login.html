@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title  >Ai Cyber</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+<body id="body1">
+    <div class="contener1">
+<img id="img2" src="{{ url_for('static', filename='img1.jpg') }}" alt="">
+        <h1 class="h1"></h1>
+        <h2 class="h2">Login Your Acoount</h2>
+        
+        <div class="input">
+            <label for="email"></label>
+            <input onkeyup="validtionemail()" type="email" name="Email" id="email" placeholder="         Enter Your Email">
+            <!-- <p class="d-none" id="emailtest">      Invalid(Please Enter your email correct)</p> -->
+
+           
+            <br>
+            <label for="password"></label>
+            <input onkeyup="validtionpasword()" type="password" name="Password" id="password" placeholder="     Enter Your password">
+            <!-- <p class="d-none" id="passwordtest">Invalid (Please Enter your password correct)</p> -->
+            <br>
+
+            <button id="login" >Login</button>
+            <button id="rigester">Rigester</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+        <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

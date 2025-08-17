@@ -1,0 +1,59 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Files</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body id="body5">
+
+<div class="main-container">
+    <div class="sidebar">
+        <h2>📚 Course Files</h2>
+        <ul class="file-list">
+            {% for file in files %}
+    <li>
+        <a href="{{ url_for('open_file', filename=file) }}">
+            {{ file }}
+        </a>
+    </li>
+{% endfor %}
+            <!-- <li><a href=".pdf" onclick="showFile('files/bnr5846-1.pdf')">📄 CEH</a></li>
+            <li><a href="ahd2.pdf" onclick="showFile('files/Hacking- The Art of Exploitation (2nd ed. 2008) - Erickson.pdf')">📘 Black hat python</a></li>
+            <li><a href="ahd3.pdf" onclick="showFile('files/linuxbasicsforhackers.pdf')">الشبكات اللاسلكيه</a></li>
+            <li><a href="ahd4.pdf" onclick="showFile('files/linuxbasicsforhackers.pdf')">فك الشيفرات السريه بلغه بايثون</a></li>
+            <li><a href="ahd5.pdf" onclick="showFile('files/linuxbasicsforhackers.pdf')">Linux</a></li> -->
+            
+        </ul>
+    </div>
+
+    <!-- <ul>
+{% for file in files %}
+    <li>
+        <a href="{{ url_for('open_file', filename=file) }}">
+            {{ file }}
+        </a>
+    </li>
+{% endfor %}
+</ul> -->
+
+        
+
+    <div class="viewer">
+        <iframe id="fileFrame" src="" frameborder="0"></iframe>
+    </div>
+</div>
+
+<script>
+ function showFile(filePath) { 
+    document.getElementById("fileFrame").src = filePath; 
+ } 
+ </script> 
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+ </html> 
+ 
+
+

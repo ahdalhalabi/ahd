@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ai Cyber</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+<body id="body2">
+    <div class="container2">
+    <nav>
+        <a href="{{ url_for('developers') }}">developers</a>
+        <a href="{{ url_for('protection') }}">Protection Instruction</a>
+        <a href="{{ url_for('library') }}" class="library-btn">📚 Library Books</a>
+    </nav>
+
+    <img id="logo" src="{{ url_for('static', filename='logo.jpg') }}" alt="Logo">
+
+
+    <div id="messages"></div>
+    <div class="input2">
+        <input type="search" id="search" placeholder="Ask me something...">
+        <button onclick="sendMessage()" id="send">Send</button>
+    </div>
+
+</div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+</body>
+</html>
